@@ -2,6 +2,17 @@
 
 Script de MATLAB para el análisis de frecuencia y estabilidad de dos sistemas de control.
 
+- `bodescrip.m`: script principal. Imprime la tabla de magnitud y fase entre 80 y 150 kHz, calcula los márgenes de ganancia y de fase y dice si el sistema en lazo cerrado es estable.
+- `Disc4DiagramasdeBode.pdf`: enunciado de la guía.
+
 ## Gráficas
-![Bode Ejercicio 1](nombre_de_tu_imagen1.png)
-![Bode Ejercicio 2](nombre_de_tu_imagen2.png)
+
+### Ejercicio 1
+Gm = Inf, Pm = 90° (a 126 rad/s)
+
+![Bode Ejercicio 1](bode_ejercicio1.png)
+
+### Ejercicio 2
+Gm = 81.8 dB (a 8.64e+05 rad/s), Pm = 90° (a 57.9 rad/s)
+
+![Bode Ejercicio 2](bode_ejercicio2.png)
